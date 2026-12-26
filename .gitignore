@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Admin and old directories
+benow-admin/
+old/
+functions/
+
+# Firebase credentials
+src/serviceAccountKey.json
+src/firebase.js
+src/benow-listing-product.json
+# Local configuration
+.DS_Store
+Thumbs.db
+
+
+functions/stf-web-34a3b-90a21c6e98cb.json
